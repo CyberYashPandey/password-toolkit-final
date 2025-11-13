@@ -86,5 +86,5 @@ password-toolkit/
 
 ## 🙋‍♂️ Author
 
-**Harshit Goel**  
-Connect with me on [LinkedIn](https://www.linkedin.com/in/harshit-goel-cs)  
+**Yash Pandey**  
+Connect with me on [LinkedIn](https://www.linkedin.com/in/yash-pandey-43345924b)  
